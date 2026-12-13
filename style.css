@@ -99,3 +99,11 @@ body.land {
 body.land nav a {
   color: #111111;
 }
+body.sky {
+  background: #38BDF8 url("sky-bg.png") center / cover no-repeat fixed;
+  color: #111111;
+}
+
+body.sky nav a {
+  color: #111111;
+}
