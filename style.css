@@ -75,3 +75,11 @@ body.water {
 body.water nav a {
   color: #FFFFFF;
 }
+body.home {
+  background: #011A41 url("home-bg.png") center / contain no-repeat fixed;
+  color: #FFFFFF;
+}
+
+body.home nav a {
+  color: #FFFFFF;
+}
