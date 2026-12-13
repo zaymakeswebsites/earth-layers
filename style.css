@@ -83,3 +83,11 @@ body.home {
 body.home nav a {
   color: #FFFFFF;
 }
+body.space {
+  background: #020617 url("space-bg.png") center / cover no-repeat fixed;
+  color: #FFFFFF;
+}
+
+body.space nav a {
+  color: #FFFFFF;
+}
