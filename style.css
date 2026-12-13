@@ -67,3 +67,11 @@ body.water main { padding-top: 168px; }
 @keyframes drop-in {
   from { opacity: 0; transform: translateY(36px); }
 }
+body.water {
+  background: url("water-bg.png") center / cover no-repeat fixed;
+  color: #FFFFFF;
+}
+
+body.water nav a {
+  color: #FFFFFF;
+}
