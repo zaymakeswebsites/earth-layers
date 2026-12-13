@@ -91,3 +91,11 @@ body.space {
 body.space nav a {
   color: #FFFFFF;
 }
+body.land {
+  background: #14532D url("land-bg.png") center / cover no-repeat fixed;
+  color: #111111;
+}
+
+body.land nav a {
+  color: #111111;
+}
