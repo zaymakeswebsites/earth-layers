@@ -76,7 +76,7 @@ body.water nav a {
   color: #FFFFFF;
 }
 body.home {
-  background: #011A41 url("home-bg.png") center / contain no-repeat fixed;
+  background: #011A41 url("home-bg.png") center / cover no-repeat fixed;
   color: #FFFFFF;
 }
 
