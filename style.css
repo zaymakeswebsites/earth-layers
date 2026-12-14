@@ -107,3 +107,86 @@ body.sky {
 body.sky nav a {
   color: #111111;
 }
+main {
+  max-width: 960px;
+}
+
+/* Bottom CTA button */
+main > p:last-of-type a {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: #38BDF8;
+  color: #111111;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* Framed photos */
+.card-img {
+  width: 260px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  flex-shrink: 0;
+}
+
+/* Side-by-side text + image rows on Space, Sky, Land, Water */
+.section-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 20px 24px;
+  margin: 20px 0;
+  border-radius: 18px;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(6px);
+}
+
+body.sky .section-card,
+body.land .section-card {
+  background: rgba(255, 255, 255, 0.68);
+}
+
+.section-card h2 {
+  margin-top: 0;
+}
+
+/* 4-image grid at the bottom of Home */
+.home-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin: 28px 0;
+}
+
+.home-tile {
+  display: block;
+  text-decoration: none;
+  color: #FFFFFF;
+  background: rgba(1, 26, 65, 0.68);
+  padding: 10px;
+  border-radius: 16px;
+  text-align: center;
+  font-weight: 700;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.home-tile img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 750px) {
+  .section-card { flex-direction: column; }
+  .card-img { width: 100%; height: 200px; }
+  .home-grid { grid-template-columns: repeat(2, 1fr); }
+}
