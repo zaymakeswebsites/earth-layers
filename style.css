@@ -214,3 +214,8 @@ body.home main h1 {
 @media (max-width: 750px) {
   .card-video { width: 100%; height: 200px; }
 }
+img[src="land2.jpg"],
+img[src="land4.jpg"] {
+  object-fit: contain;
+  background: #FFFFFF;
+}
